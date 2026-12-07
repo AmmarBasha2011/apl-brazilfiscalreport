@@ -1,0 +1,20 @@
+{
+  "name": "brazilfiscalreport",
+  "package": "BrazilFiscalReport",
+  "version": "1.0.0",
+  "title": "مكتبة brazilfiscalreport — مكتبة brazilfiscalreport للغة APL للغة APL",
+  "description": "مكتبة brazilfiscalreport للغة APL. كلمات عربية للغة APL تلف حزمة brazilfiscalreport.",
+  "entry": "brazilfiscalreport_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "BrazilFiscalReport"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "brazilfiscalreport"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-brazilfiscalreport"
+}
